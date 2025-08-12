@@ -1,0 +1,421 @@
+/**
+ * Donation page styles for Bhartiya Krishi Foundation Theme
+ */
+
+/* Main donation page layout */
+.donation-page .donation-content {
+    padding: 3rem 0;
+}
+
+/* Donation impact section */
+.donation-impact {
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+}
+
+.donation-impact h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.donation-impact h2:after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 3px;
+    background-color: #4a8522; /* Primary green color */
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.impact-item {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.impact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.impact-icon {
+    font-size: 2.5rem;
+    color: #4a8522; /* Primary green color */
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.impact-item h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.impact-item p {
+    color: #555;
+    text-align: center;
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+/* Testimonials section */
+.donation-testimonials {
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+}
+
+.donation-testimonials h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.donation-testimonials h2:after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 3px;
+    background-color: #4a8522; /* Primary green color */
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.testimonial-item {
+    padding: 1.5rem;
+}
+
+.testimonial-content {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    position: relative;
+}
+
+.testimonial-content:before {
+    content: '\201C';
+    font-size: 4rem;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    color: rgba(74, 133, 34, 0.1); /* Primary green color with opacity */
+    font-family: Georgia, serif;
+}
+
+.testimonial-content blockquote {
+    border: none;
+    padding: 0;
+    margin: 0 0 1.5rem 0;
+    font-style: italic;
+    color: #555;
+}
+
+.testimonial-meta h4 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.1rem;
+}
+
+.testimonial-meta span {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* Donation form */
+.donation-form-wrapper {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    position: sticky;
+    top: 30px;
+}
+
+.donation-form-wrapper h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.donation-intro {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.donation-amounts {
+    margin-bottom: 1.5rem;
+}
+
+.amount-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.amount-option {
+    background-color: #f5f5f5;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    padding: 0.75rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #2c3e50;
+}
+
+.amount-option:hover {
+    background-color: #e9e9e9;
+    border-color: #ccc;
+}
+
+.amount-option.active {
+    background-color: #4a8522; /* Primary green color */
+    border-color: #4a8522;
+    color: #fff;
+}
+
+.custom-amount input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.donation-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.donation-form label {
+    font-weight: 600;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.donation-form .form-control {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 0.75rem;
+    width: 100%;
+    font-size: 1rem;
+}
+
+.donation-form .form-check {
+    padding-left: 1.5rem;
+}
+
+.donation-form .form-check-input {
+    margin-top: 0.3rem;
+    margin-left: -1.5rem;
+}
+
+.donation-form .btn-primary {
+    background-color: #4a8522; /* Primary green color */
+    border-color: #4a8522;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.donation-form .btn-primary:hover {
+    background-color: #3d6e1c;
+    border-color: #3d6e1c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.secure-payment {
+    text-align: center;
+    margin-top: 1rem;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.secure-payment i {
+    color: #4a8522; /* Primary green color */
+    margin-right: 5px;
+}
+
+/* Other ways to give */
+.other-ways-to-give {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+.other-ways-to-give h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.other-ways-to-give ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem 0;
+}
+
+.other-ways-to-give li {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.other-ways-to-give li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.other-ways-to-give i {
+    color: #4a8522; /* Primary green color */
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+    float: left;
+    margin-top: 0.2rem;
+}
+
+.other-ways-to-give strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+    font-size: 1.1rem;
+    margin-left: 2.5rem;
+}
+
+.other-ways-to-give p {
+    color: #555;
+    margin-bottom: 0;
+    margin-left: 2.5rem;
+}
+
+.other-ways-to-give .btn-outline-primary {
+    color: #4a8522; /* Primary green color */
+    border-color: #4a8522;
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.other-ways-to-give .btn-outline-primary:hover {
+    background-color: #4a8522;
+    color: #fff;
+}
+
+/* Responsive styles */
+@media (max-width: 991px) {
+    .donation-form-wrapper {
+        position: static;
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .amount-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .impact-item {
+        margin-bottom: 1rem;
+    }
+    
+    .donation-impact,
+    .donation-testimonials {
+        padding: 1.5rem 0;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .donation-impact h2,
+    .donation-testimonials h2,
+    .impact-item h3,
+    .donation-form-wrapper h2,
+    .other-ways-to-give h3,
+    .other-ways-to-give strong,
+    .donation-form label {
+        color: #e0e0e0;
+    }
+    
+    .impact-item,
+    .other-ways-to-give {
+        background-color: #2c3e50;
+    }
+    
+    .impact-item p,
+    .donation-intro,
+    .other-ways-to-give p {
+        color: #bbb;
+    }
+    
+    .donation-testimonials {
+        background-color: #1a2530;
+    }
+    
+    .testimonial-content {
+        background-color: #2c3e50;
+    }
+    
+    .testimonial-content blockquote {
+        color: #bbb;
+    }
+    
+    .testimonial-meta h4 {
+        color: #e0e0e0;
+    }
+    
+    .testimonial-meta span {
+        color: #aaa;
+    }
+    
+    .donation-form-wrapper {
+        background-color: #2c3e50;
+    }
+    
+    .amount-option {
+        background-color: #1a2530;
+        border-color: #3a4a5a;
+        color: #e0e0e0;
+    }
+    
+    .amount-option:hover {
+        background-color: #253545;
+        border-color: #4a5a6a;
+    }
+    
+    .custom-amount input,
+    .donation-form .form-control {
+        background-color: #1a2530;
+        border-color: #3a4a5a;
+        color: #e0e0e0;
+    }
+    
+    .other-ways-to-give li {
+        border-bottom-color: #3a4a5a;
+    }
+}

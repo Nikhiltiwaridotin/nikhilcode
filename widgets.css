@@ -1,0 +1,183 @@
+/**
+ * Custom widget styles for Bhartiya Krishi Foundation theme
+ */
+
+/* Recent Posts Widget with Thumbnails */
+.recent-posts-widget {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recent-post-item {
+    display: flex;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.recent-post-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.recent-post-item .post-thumbnail {
+    flex: 0 0 80px;
+    margin-right: 15px;
+}
+
+.recent-post-item .post-thumbnail img {
+    border-radius: 4px;
+    width: 100%;
+    height: auto;
+}
+
+.recent-post-item .post-content {
+    flex: 1;
+}
+
+.recent-post-item .entry-title {
+    font-size: 1rem;
+    margin: 0 0 0.5rem;
+    line-height: 1.3;
+}
+
+.recent-post-item .entry-title a {
+    color: #2c3e50;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.recent-post-item .entry-title a:hover {
+    color: #4a8522; /* Primary green color */
+}
+
+.recent-post-item .post-date {
+    display: block;
+    font-size: 0.8rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+}
+
+.recent-post-item .post-excerpt {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Social Media Links Widget */
+.social-links-widget {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social-links-widget .social-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+    background-color: #4a8522; /* Primary green color */
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-links-widget .social-link:hover {
+    background-color: #6c5f23; /* Secondary brown color */
+    transform: translateY(-3px);
+}
+
+.social-links-widget .social-link i {
+    font-size: 1.2rem;
+}
+
+.social-links-widget .social-link .social-label {
+    display: none;
+    margin-left: 8px;
+    font-size: 0.9rem;
+}
+
+/* When labels are enabled */
+.social-links-widget .social-link.show-labels {
+    border-radius: 20px;
+    width: auto;
+    padding: 0 15px;
+}
+
+.social-links-widget .social-link.show-labels .social-label {
+    display: inline-block;
+}
+
+/* Contact Information Widget */
+.contact-widget {
+    font-size: 0.95rem;
+}
+
+.contact-widget > div {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-widget i {
+    margin-right: 10px;
+    color: #4a8522; /* Primary green color */
+    font-size: 1.1rem;
+    margin-top: 3px;
+}
+
+.contact-widget a {
+    color: #2c3e50;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-widget a:hover {
+    color: #4a8522; /* Primary green color */
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .recent-post-item .post-thumbnail {
+        flex: 0 0 60px;
+    }
+    
+    .recent-post-item .entry-title {
+        font-size: 0.95rem;
+    }
+    
+    .social-links-widget .social-link {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .social-links-widget .social-link i {
+        font-size: 1rem;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .recent-post-item {
+        border-bottom-color: rgba(255, 255, 255, 0.1);
+    }
+    
+    .recent-post-item .entry-title a {
+        color: #e0e0e0;
+    }
+    
+    .recent-post-item .post-date {
+        color: #aaa;
+    }
+    
+    .recent-post-item .post-excerpt {
+        color: #bbb;
+    }
+    
+    .contact-widget a {
+        color: #e0e0e0;
+    }
+}
